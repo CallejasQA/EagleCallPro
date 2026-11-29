@@ -1,0 +1,6 @@
+{
+  "name": "EagleCall Pro",
+  "description": "Grabadora automática de llamadas entrantes en formato MP3 de alta calidad con almacenamiento local, servicio en primer plano y trazabilidad completa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

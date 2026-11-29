@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">EagleCall Pro</string>
+    <string name="accessibility_service_label">Asistente de Audio EagleCall Pro</string>
+    <string name="accessibility_service_description">Habilita el enrutamiento estable de flujo de audio en llamadas entrantes en Android 10–15. No lee contenido de pantalla ni recopila datos personales.</string>
+    <string name="notification_channel_monitoring_name">Protección Activa de Llamadas</string>
+    <string name="notification_channel_monitoring_desc">Mantiene el servicio de escucha de llamadas entrantes activo en segundo plano.</string>
+    <string name="notification_channel_recording_name">Grabación de Llamada en Curso</string>
+    <string name="notification_channel_recording_desc">Indica cuando una llamada entrante está siendo grabada en MP3.</string>
+    <string name="status_active_listening">Protección Activa y Escuchando</string>
+    <string name="status_missing_permissions">Faltan Permisos</string>
+    <string name="status_recording_now">Grabando Llamada Entrante…</string>
+    <string name="nav_dashboard">Grabaciones</string>
+    <string name="nav_health">Salud del Sistema</string>
+    <string name="nav_logs">Logs Técnicos</string>
+</resources>
